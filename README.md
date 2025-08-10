@@ -1,3 +1,6 @@
+Smartcontract : 
+ST34FBHF9G9HY57TT8458168CQV5TRM2F05H504DA.token-rewards
+
 🎯 Problem Statement
 Problem in Indonesia:
 Warung customers are not loyal, and it is difficult to track their purchases.
